@@ -1,0 +1,680 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="220" viewBox="0 0 450 220" role="img">
+  <defs>
+    <filter id="neon-glow" x="-600%" y="-100%" width="1000%" height="300%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>text { font-family: 'Segoe UI', Ubuntu, sans-serif; }</style>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0019" />
+      <stop offset="100%" stop-color="#1a103c" />
+    </linearGradient>
+    <clipPath id="TeX-window">
+      <rect x="390" y="54" width="29.5" height="10" />
+    </clipPath>
+    <clipPath id="GDScript-window">
+      <rect x="390" y="79" width="29.5" height="10" />
+    </clipPath>
+    <clipPath id="C-window">
+      <rect x="390" y="104" width="29.5" height="10" />
+    </clipPath>
+    <clipPath id="TypeScript-window">
+      <rect x="390" y="129" width="29.5" height="10" />
+    </clipPath>
+    <clipPath id="VHDL-window">
+      <rect x="390" y="154" width="29.5" height="10" />
+    </clipPath>
+    <clipPath id="Kotlin-window">
+      <rect x="390" y="179" width="29.5" height="10" />
+    </clipPath>
+    <clipPath id="Java-window">
+      <rect x="390" y="204" width="29.5" height="10" />
+    </clipPath>
+    <clipPath id="C#-window">
+      <rect x="390" y="229" width="29.5" height="10" />
+    </clipPath>
+    <clipPath id="CMake-window">
+      <rect x="390" y="254" width="29.5" height="10" />
+    </clipPath>
+    <clipPath id="C++-window">
+      <rect x="390" y="279" width="29.5" height="10" />
+    </clipPath>
+    <clipPath id="BibTeX Style-window">
+      <rect x="390" y="304" width="29.5" height="10" />
+    </clipPath>
+    <clipPath id="Assembly-window">
+      <rect x="390" y="329" width="29.5" height="10" />
+    </clipPath>
+    <clipPath id="Python-window">
+      <rect x="390" y="354" width="29.5" height="10" />
+    </clipPath>
+    <clipPath id="Shell-window">
+      <rect x="390" y="379" width="29.5" height="10" />
+    </clipPath>
+    <clipPath id="HTML-window">
+      <rect x="390" y="404" width="29.5" height="10" />
+    </clipPath>
+    <clipPath id="Perl-window">
+      <rect x="390" y="429" width="29.5" height="10" />
+    </clipPath>
+    <clipPath id="Makefile-window">
+      <rect x="390" y="454" width="29.5" height="10" />
+    </clipPath>
+    <clipPath id="Standard ML-window">
+      <rect x="390" y="479" width="29.5" height="10" />
+    </clipPath>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#card-bg)" rx="10" ry="10" stroke="#9e3dff" stroke-width="2" stroke-opacity="0.3"/>
+  <text x="20" y="35" fill="#9e3dff" font-size="18" font-weight="bold">Tech Stack &amp; Linguagens</text>      
+    <text x="20" y="60" fill="#3D6117" font-size="14" font-weight="600" dominant-baseline="middle">TeX</text>
+  <rect x="120" y="54" width="270" height="12" fill="#1e1b4b" rx="4" ry="4" />
+  <rect x="120" y="54" width="49.45072870999205" height="12" fill="#9e3dff" rx="4" ry="4" filter="url(#neon-glow)">
+    <animate
+      attributeName="width"
+      from="0"
+      to="49.45072870999205"
+      dur="5s"
+      fill="freeze"
+      calcMode="spline"
+      keyTimes="0;1"
+      keySplines="0.4 0 0.2 1" />
+  </rect>
+  <g clip-path="url(#TeX-window)">
+    <g transform="translate(420, 60)">
+      <g>
+        <text x="0" y="0" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">0.0</text>
+        <text x="0" y="10" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">2.0</text>
+        <text x="0" y="20" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">4.0</text>
+        <text x="0" y="30" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">6.0</text>
+        <text x="0" y="40" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">8.0</text>
+        <text x="0" y="50" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">10.0</text>
+        <text x="0" y="60" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">12.0</text>
+        <text x="0" y="70" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">14.0</text>
+        <text x="0" y="80" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">16.0</text>
+        <text x="0" y="90" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">18.3</text>
+        <animateTransform 
+          attributeName="transform" 
+          type="translate" 
+          from="0 0" 
+          to="0 -90" 
+          dur="5s" 
+          fill="freeze"
+          calcMode="spline"
+          keyTimes="0;1"
+          keySplines="0.4 0 0.2 1" />
+      </g>
+    </g>
+  </g>  
+  <text x="430" y="60" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">%</text>
+  <text x="20" y="85" fill="#355570" font-size="14" font-weight="600" dominant-baseline="middle">GDScript</text>
+  <rect x="120" y="79" width="270" height="12" fill="#1e1b4b" rx="4" ry="4" />
+  <rect x="120" y="79" width="44.72998576026372" height="12" fill="#8a2be2" rx="4" ry="4" filter="url(#neon-glow)">
+    <animate
+      attributeName="width"
+      from="0"
+      to="44.72998576026372"
+      dur="5s"
+      fill="freeze"
+      calcMode="spline"
+      keyTimes="0;1"
+      keySplines="0.4 0 0.2 1" />
+  </rect>
+  <g clip-path="url(#GDScript-window)">
+    <g transform="translate(420, 85)">
+      <g>
+        <text x="0" y="0" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">0.0</text>
+        <text x="0" y="10" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">2.0</text>
+        <text x="0" y="20" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">4.0</text>
+        <text x="0" y="30" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">6.0</text>
+        <text x="0" y="40" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">8.0</text>
+        <text x="0" y="50" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">10.0</text>
+        <text x="0" y="60" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">12.0</text>
+        <text x="0" y="70" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">14.0</text>
+        <text x="0" y="80" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">16.6</text>
+        <animateTransform 
+          attributeName="transform" 
+          type="translate" 
+          from="0 0" 
+          to="0 -80" 
+          dur="5s" 
+          fill="freeze"
+          calcMode="spline"
+          keyTimes="0;1"
+          keySplines="0.4 0 0.2 1" />
+      </g>
+    </g>
+  </g>  
+  <text x="430" y="85" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">%</text>
+  <text x="20" y="110" fill="#555555" font-size="14" font-weight="600" dominant-baseline="middle">C</text>
+  <rect x="120" y="104" width="270" height="12" fill="#1e1b4b" rx="4" ry="4" />
+  <rect x="120" y="104" width="41.366253627527755" height="12" fill="#7c3aed" rx="4" ry="4" filter="url(#neon-glow)">
+    <animate
+      attributeName="width"
+      from="0"
+      to="41.366253627527755"
+      dur="5s"
+      fill="freeze"
+      calcMode="spline"
+      keyTimes="0;1"
+      keySplines="0.4 0 0.2 1" />
+  </rect>
+  <g clip-path="url(#C-window)">
+    <g transform="translate(420, 110)">
+      <g>
+        <text x="0" y="0" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">0.0</text>
+        <text x="0" y="10" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">2.0</text>
+        <text x="0" y="20" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">4.0</text>
+        <text x="0" y="30" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">6.0</text>
+        <text x="0" y="40" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">8.0</text>
+        <text x="0" y="50" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">10.0</text>
+        <text x="0" y="60" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">12.0</text>
+        <text x="0" y="70" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">14.0</text>
+        <text x="0" y="80" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">15.3</text>
+        <animateTransform 
+          attributeName="transform" 
+          type="translate" 
+          from="0 0" 
+          to="0 -80" 
+          dur="5s" 
+          fill="freeze"
+          calcMode="spline"
+          keyTimes="0;1"
+          keySplines="0.4 0 0.2 1" />
+      </g>
+    </g>
+  </g>  
+  <text x="430" y="110" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">%</text>
+  <text x="20" y="135" fill="#3178c6" font-size="14" font-weight="600" dominant-baseline="middle">TypeScript</text>
+  <rect x="120" y="129" width="270" height="12" fill="#1e1b4b" rx="4" ry="4" />
+  <rect x="120" y="129" width="40.606635797214935" height="12" fill="#6d28d9" rx="4" ry="4" filter="url(#neon-glow)">
+    <animate
+      attributeName="width"
+      from="0"
+      to="40.606635797214935"
+      dur="5s"
+      fill="freeze"
+      calcMode="spline"
+      keyTimes="0;1"
+      keySplines="0.4 0 0.2 1" />
+  </rect>
+  <g clip-path="url(#TypeScript-window)">
+    <g transform="translate(420, 135)">
+      <g>
+        <text x="0" y="0" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">0.0</text>
+        <text x="0" y="10" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">2.0</text>
+        <text x="0" y="20" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">4.0</text>
+        <text x="0" y="30" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">6.0</text>
+        <text x="0" y="40" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">8.0</text>
+        <text x="0" y="50" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">10.0</text>
+        <text x="0" y="60" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">12.0</text>
+        <text x="0" y="70" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">14.0</text>
+        <text x="0" y="80" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">15.0</text>
+        <animateTransform 
+          attributeName="transform" 
+          type="translate" 
+          from="0 0" 
+          to="0 -80" 
+          dur="5s" 
+          fill="freeze"
+          calcMode="spline"
+          keyTimes="0;1"
+          keySplines="0.4 0 0.2 1" />
+      </g>
+    </g>
+  </g>  
+  <text x="430" y="135" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">%</text>
+  <text x="20" y="160" fill="#adb2cb" font-size="14" font-weight="600" dominant-baseline="middle">VHDL</text>
+  <rect x="120" y="154" width="270" height="12" fill="#1e1b4b" rx="4" ry="4" />
+  <rect x="120" y="154" width="33.580407444718375" height="12" fill="#4c1d95" rx="4" ry="4" filter="url(#neon-glow)">
+    <animate
+      attributeName="width"
+      from="0"
+      to="33.580407444718375"
+      dur="5s"
+      fill="freeze"
+      calcMode="spline"
+      keyTimes="0;1"
+      keySplines="0.4 0 0.2 1" />
+  </rect>
+  <g clip-path="url(#VHDL-window)">
+    <g transform="translate(420, 160)">
+      <g>
+        <text x="0" y="0" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">0.0</text>
+        <text x="0" y="10" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">2.0</text>
+        <text x="0" y="20" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">4.0</text>
+        <text x="0" y="30" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">6.0</text>
+        <text x="0" y="40" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">8.0</text>
+        <text x="0" y="50" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">10.0</text>
+        <text x="0" y="60" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">12.4</text>
+        <animateTransform 
+          attributeName="transform" 
+          type="translate" 
+          from="0 0" 
+          to="0 -60" 
+          dur="5s" 
+          fill="freeze"
+          calcMode="spline"
+          keyTimes="0;1"
+          keySplines="0.4 0 0.2 1" />
+      </g>
+    </g>
+  </g>  
+  <text x="430" y="160" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">%</text>
+  <text x="20" y="185" fill="#A97BFF" font-size="14" font-weight="600" dominant-baseline="middle">Kotlin</text>
+  <rect x="120" y="179" width="270" height="12" fill="#1e1b4b" rx="4" ry="4" />
+  <rect x="120" y="179" width="18.345196442268985" height="12" fill="#22d3ee" rx="4" ry="4" filter="url(#neon-glow)">
+    <animate
+      attributeName="width"
+      from="0"
+      to="18.345196442268985"
+      dur="5s"
+      fill="freeze"
+      calcMode="spline"
+      keyTimes="0;1"
+      keySplines="0.4 0 0.2 1" />
+  </rect>
+  <g clip-path="url(#Kotlin-window)">
+    <g transform="translate(420, 185)">
+      <g>
+        <text x="0" y="0" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">0.0</text>
+        <text x="0" y="10" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">2.0</text>
+        <text x="0" y="20" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">4.0</text>
+        <text x="0" y="30" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">6.8</text>
+        <animateTransform 
+          attributeName="transform" 
+          type="translate" 
+          from="0 0" 
+          to="0 -30" 
+          dur="5s" 
+          fill="freeze"
+          calcMode="spline"
+          keyTimes="0;1"
+          keySplines="0.4 0 0.2 1" />
+      </g>
+    </g>
+  </g>  
+  <text x="430" y="185" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">%</text>
+  <text x="20" y="210" fill="#b07219" font-size="14" font-weight="600" dominant-baseline="middle">Java</text>
+  <rect x="120" y="204" width="270" height="12" fill="#1e1b4b" rx="4" ry="4" />
+  <rect x="120" y="204" width="14.112074335028348" height="12" fill="#9e3dff" rx="4" ry="4" filter="url(#neon-glow)">
+    <animate
+      attributeName="width"
+      from="0"
+      to="14.112074335028348"
+      dur="5s"
+      fill="freeze"
+      calcMode="spline"
+      keyTimes="0;1"
+      keySplines="0.4 0 0.2 1" />
+  </rect>
+  <g clip-path="url(#Java-window)">
+    <g transform="translate(420, 210)">
+      <g>
+        <text x="0" y="0" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">0.0</text>
+        <text x="0" y="10" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">2.0</text>
+        <text x="0" y="20" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">4.0</text>
+        <text x="0" y="30" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">5.2</text>
+        <animateTransform 
+          attributeName="transform" 
+          type="translate" 
+          from="0 0" 
+          to="0 -30" 
+          dur="5s" 
+          fill="freeze"
+          calcMode="spline"
+          keyTimes="0;1"
+          keySplines="0.4 0 0.2 1" />
+      </g>
+    </g>
+  </g>  
+  <text x="430" y="210" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">%</text>
+  <text x="20" y="235" fill="#7355dd" font-size="14" font-weight="600" dominant-baseline="middle">C#</text>
+  <rect x="120" y="229" width="270" height="12" fill="#1e1b4b" rx="4" ry="4" />
+  <rect x="120" y="229" width="8.015935086029236" height="12" fill="#8a2be2" rx="4" ry="4" filter="url(#neon-glow)">
+    <animate
+      attributeName="width"
+      from="0"
+      to="8.015935086029236"
+      dur="5s"
+      fill="freeze"
+      calcMode="spline"
+      keyTimes="0;1"
+      keySplines="0.4 0 0.2 1" />
+  </rect>
+  <g clip-path="url(#C#-window)">
+    <g transform="translate(420, 235)">
+      <g>
+        <text x="0" y="0" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">0.0</text>
+        <text x="0" y="10" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">3.0</text>
+        <animateTransform 
+          attributeName="transform" 
+          type="translate" 
+          from="0 0" 
+          to="0 -10" 
+          dur="5s" 
+          fill="freeze"
+          calcMode="spline"
+          keyTimes="0;1"
+          keySplines="0.4 0 0.2 1" />
+      </g>
+    </g>
+  </g>  
+  <text x="430" y="235" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">%</text>
+  <text x="20" y="260" fill="#DA3434" font-size="14" font-weight="600" dominant-baseline="middle">CMake</text>
+  <rect x="120" y="254" width="270" height="12" fill="#1e1b4b" rx="4" ry="4" />
+  <rect x="120" y="254" width="7.612400787491463" height="12" fill="#7c3aed" rx="4" ry="4" filter="url(#neon-glow)">
+    <animate
+      attributeName="width"
+      from="0"
+      to="7.612400787491463"
+      dur="5s"
+      fill="freeze"
+      calcMode="spline"
+      keyTimes="0;1"
+      keySplines="0.4 0 0.2 1" />
+  </rect>
+  <g clip-path="url(#CMake-window)">
+    <g transform="translate(420, 260)">
+      <g>
+        <text x="0" y="0" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">0.0</text>
+        <text x="0" y="10" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">2.8</text>
+        <animateTransform 
+          attributeName="transform" 
+          type="translate" 
+          from="0 0" 
+          to="0 -10" 
+          dur="5s" 
+          fill="freeze"
+          calcMode="spline"
+          keyTimes="0;1"
+          keySplines="0.4 0 0.2 1" />
+      </g>
+    </g>
+  </g>  
+  <text x="430" y="260" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">%</text>
+  <text x="20" y="285" fill="#f34b7d" font-size="14" font-weight="600" dominant-baseline="middle">C++</text>
+  <rect x="120" y="279" width="270" height="12" fill="#1e1b4b" rx="4" ry="4" />
+  <rect x="120" y="279" width="6.650407464746138" height="12" fill="#6d28d9" rx="4" ry="4" filter="url(#neon-glow)">
+    <animate
+      attributeName="width"
+      from="0"
+      to="6.650407464746138"
+      dur="5s"
+      fill="freeze"
+      calcMode="spline"
+      keyTimes="0;1"
+      keySplines="0.4 0 0.2 1" />
+  </rect>
+  <g clip-path="url(#C++-window)">
+    <g transform="translate(420, 285)">
+      <g>
+        <text x="0" y="0" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">0.0</text>
+        <text x="0" y="10" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">2.5</text>
+        <animateTransform 
+          attributeName="transform" 
+          type="translate" 
+          from="0 0" 
+          to="0 -10" 
+          dur="5s" 
+          fill="freeze"
+          calcMode="spline"
+          keyTimes="0;1"
+          keySplines="0.4 0 0.2 1" />
+      </g>
+    </g>
+  </g>  
+  <text x="430" y="285" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">%</text>
+  <text x="20" y="310" fill="null" font-size="14" font-weight="600" dominant-baseline="middle">BibTeX Style</text>
+  <rect x="120" y="304" width="270" height="12" fill="#1e1b4b" rx="4" ry="4" />
+  <rect x="120" y="304" width="2.955736650998283" height="12" fill="#4c1d95" rx="4" ry="4" filter="url(#neon-glow)">
+    <animate
+      attributeName="width"
+      from="0"
+      to="2.955736650998283"
+      dur="5s"
+      fill="freeze"
+      calcMode="spline"
+      keyTimes="0;1"
+      keySplines="0.4 0 0.2 1" />
+  </rect>
+  <g clip-path="url(#BibTeX Style-window)">
+    <g transform="translate(420, 310)">
+      <g>
+        <text x="0" y="0" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">0.0</text>
+        <text x="0" y="10" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">1.1</text>
+        <animateTransform 
+          attributeName="transform" 
+          type="translate" 
+          from="0 0" 
+          to="0 -10" 
+          dur="5s" 
+          fill="freeze"
+          calcMode="spline"
+          keyTimes="0;1"
+          keySplines="0.4 0 0.2 1" />
+      </g>
+    </g>
+  </g>  
+  <text x="430" y="310" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">%</text>
+  <text x="20" y="335" fill="#6E4C13" font-size="14" font-weight="600" dominant-baseline="middle">Assembly</text>
+  <rect x="120" y="329" width="270" height="12" fill="#1e1b4b" rx="4" ry="4" />
+  <rect x="120" y="329" width="1.183565421674441" height="12" fill="#22d3ee" rx="4" ry="4" filter="url(#neon-glow)">
+    <animate
+      attributeName="width"
+      from="0"
+      to="1.183565421674441"
+      dur="5s"
+      fill="freeze"
+      calcMode="spline"
+      keyTimes="0;1"
+      keySplines="0.4 0 0.2 1" />
+  </rect>
+  <g clip-path="url(#Assembly-window)">
+    <g transform="translate(420, 335)">
+      <g>
+        <text x="0" y="0" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">0.4</text>
+        <animateTransform 
+          attributeName="transform" 
+          type="translate" 
+          from="0 0" 
+          to="0 -0" 
+          dur="5s" 
+          fill="freeze"
+          calcMode="spline"
+          keyTimes="0;1"
+          keySplines="0.4 0 0.2 1" />
+      </g>
+    </g>
+  </g>  
+  <text x="430" y="335" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">%</text>
+  <text x="20" y="360" fill="#3572A5" font-size="14" font-weight="600" dominant-baseline="middle">Python</text>
+  <rect x="120" y="354" width="270" height="12" fill="#1e1b4b" rx="4" ry="4" />
+  <rect x="120" y="354" width="0.8885865810012678" height="12" fill="#9e3dff" rx="4" ry="4" filter="url(#neon-glow)">
+    <animate
+      attributeName="width"
+      from="0"
+      to="0.8885865810012678"
+      dur="5s"
+      fill="freeze"
+      calcMode="spline"
+      keyTimes="0;1"
+      keySplines="0.4 0 0.2 1" />
+  </rect>
+  <g clip-path="url(#Python-window)">
+    <g transform="translate(420, 360)">
+      <g>
+        <text x="0" y="0" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">0.3</text>
+        <animateTransform 
+          attributeName="transform" 
+          type="translate" 
+          from="0 0" 
+          to="0 -0" 
+          dur="5s" 
+          fill="freeze"
+          calcMode="spline"
+          keyTimes="0;1"
+          keySplines="0.4 0 0.2 1" />
+      </g>
+    </g>
+  </g>  
+  <text x="430" y="360" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">%</text>
+  <text x="20" y="385" fill="#89e051" font-size="14" font-weight="600" dominant-baseline="middle">Shell</text>
+  <rect x="120" y="379" width="270" height="12" fill="#1e1b4b" rx="4" ry="4" />
+  <rect x="120" y="379" width="0.3524334727932915" height="12" fill="#8a2be2" rx="4" ry="4" filter="url(#neon-glow)">
+    <animate
+      attributeName="width"
+      from="0"
+      to="0.3524334727932915"
+      dur="5s"
+      fill="freeze"
+      calcMode="spline"
+      keyTimes="0;1"
+      keySplines="0.4 0 0.2 1" />
+  </rect>
+  <g clip-path="url(#Shell-window)">
+    <g transform="translate(420, 385)">
+      <g>
+        <text x="0" y="0" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">0.1</text>
+        <animateTransform 
+          attributeName="transform" 
+          type="translate" 
+          from="0 0" 
+          to="0 -0" 
+          dur="5s" 
+          fill="freeze"
+          calcMode="spline"
+          keyTimes="0;1"
+          keySplines="0.4 0 0.2 1" />
+      </g>
+    </g>
+  </g>  
+  <text x="430" y="385" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">%</text>
+  <text x="20" y="410" fill="#e34c26" font-size="14" font-weight="600" dominant-baseline="middle">HTML</text>
+  <rect x="120" y="404" width="270" height="12" fill="#1e1b4b" rx="4" ry="4" />
+  <rect x="120" y="404" width="0.07394749122283485" height="12" fill="#7c3aed" rx="4" ry="4" filter="url(#neon-glow)">
+    <animate
+      attributeName="width"
+      from="0"
+      to="0.07394749122283485"
+      dur="5s"
+      fill="freeze"
+      calcMode="spline"
+      keyTimes="0;1"
+      keySplines="0.4 0 0.2 1" />
+  </rect>
+  <g clip-path="url(#HTML-window)">
+    <g transform="translate(420, 410)">
+      <g>
+        <text x="0" y="0" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">0.0</text>
+        <animateTransform 
+          attributeName="transform" 
+          type="translate" 
+          from="0 0" 
+          to="0 -0" 
+          dur="5s" 
+          fill="freeze"
+          calcMode="spline"
+          keyTimes="0;1"
+          keySplines="0.4 0 0.2 1" />
+      </g>
+    </g>
+  </g>  
+  <text x="430" y="410" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">%</text>
+  <text x="20" y="435" fill="#0298c3" font-size="14" font-weight="600" dominant-baseline="middle">Perl</text>
+  <rect x="120" y="429" width="270" height="12" fill="#1e1b4b" rx="4" ry="4" />
+  <rect x="120" y="429" width="0.05421013524745297" height="12" fill="#6d28d9" rx="4" ry="4" filter="url(#neon-glow)">
+    <animate
+      attributeName="width"
+      from="0"
+      to="0.05421013524745297"
+      dur="5s"
+      fill="freeze"
+      calcMode="spline"
+      keyTimes="0;1"
+      keySplines="0.4 0 0.2 1" />
+  </rect>
+  <g clip-path="url(#Perl-window)">
+    <g transform="translate(420, 435)">
+      <g>
+        <text x="0" y="0" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">0.0</text>
+        <animateTransform 
+          attributeName="transform" 
+          type="translate" 
+          from="0 0" 
+          to="0 -0" 
+          dur="5s" 
+          fill="freeze"
+          calcMode="spline"
+          keyTimes="0;1"
+          keySplines="0.4 0 0.2 1" />
+      </g>
+    </g>
+  </g>  
+  <text x="430" y="435" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">%</text>
+  <text x="20" y="460" fill="#427819" font-size="14" font-weight="600" dominant-baseline="middle">Makefile</text>
+  <rect x="120" y="454" width="270" height="12" fill="#1e1b4b" rx="4" ry="4" />
+  <rect x="120" y="454" width="0.017168795951188347" height="12" fill="#4c1d95" rx="4" ry="4" filter="url(#neon-glow)">
+    <animate
+      attributeName="width"
+      from="0"
+      to="0.017168795951188347"
+      dur="5s"
+      fill="freeze"
+      calcMode="spline"
+      keyTimes="0;1"
+      keySplines="0.4 0 0.2 1" />
+  </rect>
+  <g clip-path="url(#Makefile-window)">
+    <g transform="translate(420, 460)">
+      <g>
+        <text x="0" y="0" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">0.0</text>
+        <animateTransform 
+          attributeName="transform" 
+          type="translate" 
+          from="0 0" 
+          to="0 -0" 
+          dur="5s" 
+          fill="freeze"
+          calcMode="spline"
+          keyTimes="0;1"
+          keySplines="0.4 0 0.2 1" />
+      </g>
+    </g>
+  </g>  
+  <text x="430" y="460" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">%</text>
+  <text x="20" y="485" fill="#dc566d" font-size="14" font-weight="600" dominant-baseline="middle">Standard ML</text>
+  <rect x="120" y="479" width="270" height="12" fill="#1e1b4b" rx="4" ry="4" />
+  <rect x="120" y="479" width="0.004325995830220686" height="12" fill="#22d3ee" rx="4" ry="4" filter="url(#neon-glow)">
+    <animate
+      attributeName="width"
+      from="0"
+      to="0.004325995830220686"
+      dur="5s"
+      fill="freeze"
+      calcMode="spline"
+      keyTimes="0;1"
+      keySplines="0.4 0 0.2 1" />
+  </rect>
+  <g clip-path="url(#Standard ML-window)">
+    <g transform="translate(420, 485)">
+      <g>
+        <text x="0" y="0" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">0.0</text>
+        <animateTransform 
+          attributeName="transform" 
+          type="translate" 
+          from="0 0" 
+          to="0 -0" 
+          dur="5s" 
+          fill="freeze"
+          calcMode="spline"
+          keyTimes="0;1"
+          keySplines="0.4 0 0.2 1" />
+      </g>
+    </g>
+  </g>  
+  <text x="430" y="485" fill="#94a3b8" font-size="12" font-weight="bold" text-anchor="end" dominant-baseline="middle">%</text>
+</svg>
